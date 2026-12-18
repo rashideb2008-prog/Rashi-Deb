@@ -27,6 +27,8 @@
 - Logistics and Delivery Performance Analysis Using Python
 - Data Cleaning and Data Visualization
 - Business Analytics Projects
+- https://colab.research.google.com/drive/1XCcTA4xU9EvLPOTojDn8x8yX8MtvLGgW?usp=sharing
+- 
 
 ##  Career Goals
 
